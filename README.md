@@ -1,5 +1,8 @@
 # Presettingway
 
+##Currently abandoned
+In favor of using Lightwarden since this has virtually no use at the moment. Never did come back and finish up the UI and final features anyway.
+
 ## Foreword
 
 This project in its entirety is coded by AI. It is "vibe coded." The premise, as well as ideas for features and iterations are the only human elements. All code for this project (not its dependencies) is AI generated.
